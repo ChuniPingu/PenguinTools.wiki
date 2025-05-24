@@ -5,7 +5,8 @@
 
 # Features  
 
-1. **Song ID Recognition**: Automatically reads numeric Song IDs.  
+1. **Song ID Recognition**: Automatically reads numeric Song IDs.
+
    ![Song ID Example](Assets/song-id.png)  
 
 2. **Asset Updates**: Currently, using "Collect A000" in the "Misc" section updates the following records:
@@ -43,12 +44,16 @@ The current tool supports converting most TIL speed change cases, but note the f
 
 2. **Internal Overlap**:  
    When a Slide head (TIL=1) overlaps inside a Hold head (TIL=2) (as shown), since higher TIL values take priority, the SLA at Hold head will override the SLA at Slide head, causing the Slide head's speed to adopt the speed of Hold head's speed.
+
    ![Internal Overlap Example](Assets/til-partial-overlapped.png)
+
    > **Solution**: Set the TIL at Slide head value higher than the TIL at Hold head (e.g., TIL=3).
 
 3. **Full Object Overlap**:
    When a Slide head (TIL=1) fully covers a Tap (TIL=2)
+
    ![Full Overlap Example](Assets/til-full-overlapped.png)
+
    > **Solution**: None.
 
 # Property Directive Guide
