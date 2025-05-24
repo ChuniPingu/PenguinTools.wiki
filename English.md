@@ -40,6 +40,7 @@ The current tool supports converting most TIL speed change cases, but note the f
 
 1. **Partial Overlap**:
    No issues - feel free to use it.
+
    ![Partial Overlap Example](Assets/til-not-overlap.png)
 
 2. **Internal Overlap**:  
