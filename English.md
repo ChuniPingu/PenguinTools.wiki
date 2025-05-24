@@ -19,11 +19,11 @@
 
 ## Multi-Difficulty Merging Rules
 
-![Main Difficulty Marker Example](Assets/meta-main.png)
-
 - Charts with the same Song ID but different difficulties will be merged into a single song.
 - **Main Difficulty Marker**: Add the `#meta main` directive in the chart properties' "Comment" field.
   - If unmarked, the highest difficulty chart's properties will be used by default.
+
+![Main Difficulty Marker Example](Assets/meta-main.png)
 
 > ⚠️ World's End charts must use unique Song IDs; otherwise, other difficulty charts will not display properly under normal categories.
 
