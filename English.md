@@ -1,11 +1,9 @@
-# PinguTools User Guide  
-
-## Recommendations  
+# Recommendations  
 
 - Use `.wav` format to minimize audio latency differences between the game and Margrete.  
 - Chart are automatically loaded upon selection. Click the "Reload" button to update modified charts (note: edited attributes will be overwritten, which is why I recommend setting chart properties in Margrete first).  
 
-## Features  
+# Features  
 
 1. **Song ID Recognition**: Automatically reads numeric Song IDs.  
    ![Song ID Example](Assets/song-id.png)  
@@ -16,9 +14,9 @@
    - Notes Field Line Color
    - World's END Tag
 
-## Batch Conversion
+# Batch Conversion
 
-### Multi-Difficulty Merging Rules
+## Multi-Difficulty Merging Rules
 
 ![Main Difficulty Marker Example](Assets/meta-main.png)
 
@@ -28,14 +26,14 @@
 
 > ⚠️ World's End charts must use unique Song IDs; otherwise, other difficulty charts will not display properly under normal categories.
 
-## TIL Speed Change Conversion Notes
+# TIL Speed Change Conversion Notes
 
 Supports conversion for SLP (speed change indicators) and SLA (speed change areas):
 
 - SLP sets speed values for different speed change zones.
 - SLA selects all objects within the designated area.
 
-### Compatibility Notes
+## Compatibility Notes
 
 The current tool supports converting most TIL speed change cases, but note the following exceptions:
 
@@ -53,11 +51,11 @@ The current tool supports converting most TIL speed change cases, but note the f
    ![Full Overlap Example](Assets/til-full-overlapped.png)
    > **Solution**: None.
 
-## Property Directive Guide
+# Property Directive Guide
 
 The following directives can be written in the chart properties' "Comment" field to configure attributes during batch conversion.
 
-### StringID Parameter Notes
+## StringID Parameter Notes
 
 - If only one parameter is provided, the tool will attempt to search for existing in-game IDs or names.
   - Example 1: `#meta stage 114514` → Searches for and uses the background with ID 114514.
@@ -66,13 +64,13 @@ The following directives can be written in the chart properties' "Comment" field
 - If two parameters are provided, custom values will be used directly without searching.
   - Example: `#meta stage 114514 CustomBG` → Directly sets the background to "CustomBG".
 
-### `#meta stage` – Set Background  
+## `#meta stage` – Set Background  
 
 ```
 Syntax: #meta stage [StringID]
 ```  
 
-### `#meta genre` – Set Genre
+## `#meta genre` – Set Genre
 
 ```
 Syntax: #meta genre [StringID]
@@ -80,7 +78,7 @@ Syntax: #meta genre [StringID]
 
 - Example: `#meta genre 1` → Sets the genre ID to 1.
 
-### `#meta normalize` – Audio Normalization Control
+## `#meta normalize` – Audio Normalization Control
 
 ```
 Syntax: #meta normalize [true/false]
@@ -89,7 +87,7 @@ Syntax: #meta normalize [true/false]
 - When set to `true`, audio will undergo loudness and format normalization.
 - Example: `#meta normalize false` → Disables normalization.
 
-### `#meta main` – Main Difficulty
+## `#meta main` – Main Difficulty
 
 ```
 Syntax: #meta main [true/false]
@@ -97,7 +95,7 @@ Syntax: #meta main [true/false]
 
 - During batch conversion, marks which difficulty will be used to generate the `Music.xml` file.
 
-### Usage Example  
+## Usage Example  
 
 ![Property Directive Example](Assets/meta-command-zh.png)
 
